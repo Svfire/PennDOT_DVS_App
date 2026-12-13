@@ -1,0 +1,7 @@
+measure,value
+Complaints in test set,1000.0
+Sent to automatic routing,931.0
+Sent to a person (low confidence),69.0
+Share automated,0.931
+Accuracy of automatic routing,0.9795918367346939
+Accuracy if everything were automatic,0.95

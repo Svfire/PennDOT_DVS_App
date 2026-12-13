@@ -1,0 +1,46 @@
+Loaded 156,298 synthetic visits (254 open days)
+
+Calibration (as-is). Target: about 90% within 30 minutes (OFFICIAL)
+ windows  avg_wait_min  share_within_30_min  p90_wait_min
+       3        67.121                0.411       173.405
+       4        29.949                0.661        90.305
+       5        12.843                0.819        45.411
+       6         4.710                0.958        17.601
+90% falls between 5 and 6 windows; both are compared
+
+One average center, mean of 5 replications
+                                5 windows: As-is  5 windows: To-be (AI pre-check)  5 windows: Change  6 windows: As-is  6 windows: To-be (AI pre-check)  6 windows: Change
+customers_per_center_year              41050.200                        40578.800           -471.400         41050.200                        40578.800           -471.400
+avg_wait_min                              12.133                           10.374             -1.759             4.284                            3.384             -0.900
+p90_wait_min                              43.201                           37.943             -5.258            15.720                           12.466             -3.254
+share_within_30_min                        0.836                            0.862              0.026             0.963                            0.980              0.017
+share_over_60_min                          0.049                            0.028             -0.020             0.001                            0.000             -0.001
+avg_overtime_min_per_day                   0.015                            0.033              0.018             0.014                            0.033              0.019
+days_with_overtime                         1.600                            1.200             -0.400             1.400                            1.200             -0.200
+avg_customers_waiting_at_close             0.000                            0.000              0.000             0.000                            0.000              0.000
+
+Peak month (April 2025), 5 windows
+scenario                           As-is  To-be (AI pre-check)  Change
+customers_per_center_year       5041.800              4972.600 -69.200
+avg_wait_min                      33.682                29.222  -4.460
+p90_wait_min                      76.496                66.435 -10.061
+share_within_30_min                0.497                 0.538   0.041
+share_over_60_min                  0.224                 0.153  -0.071
+avg_overtime_min_per_day           0.100                 0.000  -0.100
+days_with_overtime                 0.200                 0.000  -0.200
+avg_customers_waiting_at_close     0.000                 0.000   0.000
+
+Step 5 scenarios (each re-run with its own inputs)
+          windows  as_is_avg_wait  to_be_avg_wait  wait_reduction
+scenario                                                         
+Best          5.0          13.437           9.338           4.099
+Worst         6.0           0.473           0.471           0.001
+
+Statewide effects (5% sample x 20)
+                                                      measure    value
+           Repeat REAL ID visits avoided per year (statewide)  35660.0
+                   Counter minutes saved per year (statewide) 773634.0
+                     Counter hours saved per year (statewide)  12894.0
+REAL ID document problems caught before the visit (statewide)  35660.0
+
+Saved results/ and queue_wait_april.png

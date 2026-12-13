@@ -1,0 +1,52 @@
+Complaints: 5,000  (train 4,000 / test 1,000)
+
+Test 1, standard split: accuracy 0.950, macro F1 0.948
+                                     precision  recall  f1-score  support
+Call center / phone                      0.993   0.946     0.969    149.0
+Commercial license (CDL)                 0.982   0.885     0.931     61.0
+Incorrect record / data entry error      0.932   0.957     0.944    115.0
+Online services / website                0.944   0.952     0.948    125.0
+REAL ID documents                        0.923   0.995     0.957    192.0
+Registration and title delays            0.946   0.946     0.946    148.0
+Wait times at centers                    0.956   0.929     0.942    210.0
+
+Confusion matrix (rows = true, columns = predicted)
+                                     Call center / phone  Commercial license (CDL)  Incorrect record / data entry error  Online services / website  REAL ID documents  Registration and title delays  Wait times at centers
+Call center / phone                                  141                         0                                    1                          0                  3                              1                      3
+Commercial license (CDL)                               0                        54                                    0                          3                  1                              1                      2
+Incorrect record / data entry error                    0                         1                                  110                          0                  1                              1                      2
+Online services / website                              0                         0                                    1                        119                  2                              1                      2
+REAL ID documents                                      0                         0                                    0                          1                191                              0                      0
+Registration and title delays                          1                         0                                    3                          1                  3                            140                      0
+Wait times at centers                                  0                         0                                    3                          2                  6                              4                    195
+
+Test 2, unseen wording: mean accuracy 0.385, mean macro F1 0.338
+ fold  test_size  accuracy  macro_f1  share_sent_to_person  accuracy_of_automatic
+    0       1223     0.486     0.438                 0.901                  0.000
+    1       1280     0.289     0.213                 0.866                  0.269
+    2       1239     0.388     0.394                 0.897                  0.000
+    3       1258     0.376     0.307                 0.898                  0.023
+
+Test 3, human review below 60% confidence
+                              measure    value
+               Complaints in test set 1000.000
+            Sent to automatic routing  931.000
+    Sent to a person (low confidence)   69.000
+                      Share automated    0.931
+        Accuracy of automatic routing    0.980
+Accuracy if everything were automatic    0.950
+
+Accuracy by group (test set)
+             group         group_type   n  accuracy  sent_to_person
+Non-native English      writing_style  96     0.938           0.042
+  Short / informal      writing_style 213     0.948           0.080
+          Standard      writing_style 691     0.952           0.069
+             16-24          age_group 154     0.948           0.084
+             25-44          age_group 359     0.950           0.058
+             45-64          age_group 292     0.949           0.089
+               65+          age_group 195     0.954           0.046
+           English preferred_language 836     0.951           0.061
+             Other preferred_language  62     0.984           0.065
+           Spanish preferred_language 102     0.922           0.137
+
+Saved results/

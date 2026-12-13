@@ -1,0 +1,9 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+# macOS / Office
+.DS_Store
+~$*
+# Streamlit local config
+.streamlit/secrets.toml

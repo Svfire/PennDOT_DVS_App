@@ -1,0 +1,27 @@
+1 and 3. Accuracy by group (95% CI) and chi-square p-value
+          test         group_type              group    n  accuracy  ci_low  ci_high  sent_to_person  chi_square_p  permutation_p                                flag
+ Standard test      writing_style Non-native English   96     0.938   0.870    0.971           0.042         0.818          0.797                                    
+ Standard test      writing_style   Short / informal  213     0.948   0.910    0.971           0.080         0.818          0.797               more sent to a person
+ Standard test      writing_style           Standard  691     0.952   0.934    0.966           0.069         0.818          0.797               more sent to a person
+ Standard test          age_group              16-24  154     0.948   0.901    0.973           0.084         0.994          0.992               more sent to a person
+ Standard test          age_group              25-44  359     0.950   0.922    0.968           0.058         0.994          0.992               more sent to a person
+ Standard test          age_group              45-64  292     0.949   0.917    0.969           0.089         0.994          0.992               more sent to a person
+ Standard test          age_group                65+  195     0.954   0.915    0.976           0.046         0.994          0.992                                    
+ Standard test preferred_language            English  836     0.951   0.934    0.964           0.061         0.197          0.199                                    
+ Standard test preferred_language              Other   62     0.984   0.914    0.997           0.065         0.197          0.199                                    
+ Standard test preferred_language            Spanish  102     0.922   0.853    0.960           0.137         0.197          0.199 accuracy gap; more sent to a person
+Unseen wording      writing_style Non-native English  489     0.382   0.340    0.426           0.902         0.554          0.549                                    
+Unseen wording      writing_style   Short / informal 1000     0.369   0.340    0.399           0.878         0.554          0.549                                    
+Unseen wording      writing_style           Standard 3511     0.388   0.372    0.404           0.893         0.554          0.549                                    
+Unseen wording          age_group              16-24  730     0.378   0.344    0.414           0.888         0.127          0.131                        accuracy gap
+Unseen wording          age_group              25-44 1688     0.387   0.364    0.411           0.895         0.127          0.131                        accuracy gap
+Unseen wording          age_group              45-64 1561     0.365   0.341    0.389           0.890         0.127          0.131                        accuracy gap
+Unseen wording          age_group                65+ 1021     0.410   0.381    0.441           0.887         0.127          0.131                                    
+Unseen wording preferred_language            English 4245     0.384   0.370    0.399           0.892         0.967          0.970                                    
+Unseen wording preferred_language              Other  258     0.384   0.326    0.444           0.884         0.967          0.970                                    
+Unseen wording preferred_language            Spanish  497     0.378   0.337    0.422           0.883         0.967          0.970                                    
+
+2. Same complaint rewritten in another style
+      rewritten_as  complaints  text_actually_changed  category_flipped  accuracy_original  accuracy_rewritten  sent_to_person_original  sent_to_person_rewritten
+  Short / informal         691                  1.000             0.006              0.952               0.949                    0.069                     0.074
+Non-native English         691                  0.391             0.007              0.952               0.954                    0.069                     0.075
